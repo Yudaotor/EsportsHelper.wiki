@@ -1,4 +1,5 @@
-​本文使用的是ubuntu22.04，如果你是其他的linux，思路一致，局部代码自行变通
+​本文使用的是ubuntu22.04，如果你是其他的linux，思路一致，局部代码自行变通  
+和windows一样，来自中国大陆的需要配合VPN使用  
 前置准备
 
 1. sudo apt install git -y
