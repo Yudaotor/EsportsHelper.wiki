@@ -1,4 +1,5 @@
-​    前置准备
+​本文使用的是ubuntu22.04，如果你是其他的linux，思路一致，局部代码自行变通
+前置准备
 
 1. sudo apt install git -y
 
